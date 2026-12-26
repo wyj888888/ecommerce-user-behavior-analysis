@@ -1,0 +1,26 @@
+﻿metric,value,unit,definition,note
+sample_rows,2000000,rows,蓄水池随机抽样行数,seed=42 从 1 亿行等概率抽取
+clean_rows,1998862,rows,清洗后行数,剔除异常时间戳 1138 行
+dirty_rows,1138,rows,窗口外脏数据行数,占 0.057% 与全量推算比例一致
+total_users,711806,users,COUNT(DISTINCT user_id),user_id 覆盖 1~1018011 验证抽样无偏
+behavior_pv,1791924,count,behavior=pv 的次数,占 89.6%
+behavior_cart,110333,count,behavior=cart 的次数,占 5.5%
+behavior_fav,57583,count,behavior=fav 的次数,占 2.9%
+behavior_buy,40160,count,behavior=buy 的次数,占 2.0%
+buyers,38388,users,购买过的去重用户数,
+event_buy_rate,2.24,percent,购买次数/点击次数,分母含重复点击
+user_buy_rate,5.39,percent,购买用户数/总用户数,衡量运营效果的常用口径
+pv_users_funnel,677699,users,漏斗第一层点击用户,
+cart_users_funnel,96268,users,漏斗第二层加购用户,
+buy_users_funnel,38388,users,漏斗第三层购买用户,
+pv_to_cart_rate,14.21,percent,加购用户/点击用户,最大流失环节 85.8% 未加购
+cart_to_buy_rate,39.88,percent,购买用户/加购用户,加购是最强购买信号
+pv_to_buy_rate,5.66,percent,购买用户/点击用户,全链路总转化
+peak_hour,21,hour,24 小时活跃峰值小时,北京时间 UTC+8
+peak_hour_actions,166752,count,峰值小时行为次数,
+repurchase_rate_cnt,4.28,percent,口径A 购买次数>=2,观察窗口仅 9 天
+repurchase_rate_days,2.98,percent,口径B 跨天购买>=2 天,真·回头客口径
+avg_buy_times,1.05,times,人均购买次数,购买 1 次者 36745 人
+buy_2_times_users,1533,users,购买 2 次用户数,
+buy_3plus_users,110,users,购买 3 次及以上用户数,长尾
+repurchase_buy_share,8.50,percent,复购用户贡献的购买量占比,

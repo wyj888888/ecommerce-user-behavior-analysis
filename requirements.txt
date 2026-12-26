@@ -1,0 +1,12 @@
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+jupyterlab>=4.0
+
+# 说明：
+# - SQL 复算使用 Python 标准库内置的 sqlite3，无需额外安装。
+# - 本项目实测环境：Python 3.14.6 + pandas 3.0.3 + matplotlib 3.11.0。
+# - 图表中文显示依赖系统字体 SimHei（Windows 自带）；
+#   若在 macOS/Linux 运行出现方框，请把 notebooks 中的
+#   plt.rcParams['font.sans-serif'] = ['SimHei'] 改为
+#   ['PingFang SC']（macOS）或 ['Noto Sans CJK SC']（Linux）。
